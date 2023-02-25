@@ -6,4 +6,15 @@ Welcome to the aws-1-click-change-eip wiki!
 https://www.youtube.com/watch?v=kpuqc_7DQZA
 https://docs.aws.amazon.com/step-functions/latest/apireference/API_StartExecution.html
 
+3、通过HTTP Rest工具调用api，查找aws stepfunctions endpoint
+
+* https://docs.aws.amazon.com/general/latest/gr/step-functions.html
+
+* states.ap-northeast-1.amazonaws.com
+
+
+
 _3、使用iphone上的AWS IOT 1-Click APP 通过IOT平台调用stepfunction的函数，实现一键触发更换IP。_
+
+
+https://ec2.ap-northeast-1.amazonaws.com/?Action=DescribeInstances
